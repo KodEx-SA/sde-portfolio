@@ -1,8 +1,8 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { Terminal, GitBranch, Mail, MapPin, ArrowUpRight, Download } from "lucide-react"
-import { FaGithub, FaTwitter } from "react-icons/fa"
+import { Terminal, Mail, MapPin, ArrowUpRight } from "lucide-react"
+import { FaGithub } from "react-icons/fa"
 
 const quickLinks = [
   { label: "home", href: "#hero" },
@@ -14,17 +14,16 @@ const quickLinks = [
 ]
 
 const techStack = [
-  "Next.js 16",
+  "React",
   "TypeScript",
   "Tailwind CSS v4",
-  "shadcn/ui",
-  "Magic UI",
+  "Python",
+  "AI integration",
   "Lucide Icons",
 ]
 
 const socials = [
   { label: "GitHub", href: "https://github.com/KodEx-SA", icon: FaGithub },
-  { label: "Twitter", href: "https://twitter.com/ashley_motsie", icon: FaTwitter },
   { label: "Email", href: "mailto:motsieashley31@gmail.com", icon: Mail },
 ]
 
@@ -115,11 +114,11 @@ export default function Footer() {
                 </div>
               </div>
               <p className="text-gray-700 font-mono text-xs leading-relaxed">
-                Software Developer &amp; AI Engineer building production-ready software from South Africa.
+                Software Developer, AI Engineer and IT Technician based in South Africa.
               </p>
               <div className="flex items-center gap-1.5 text-gray-700 font-mono text-[10px]">
                 <MapPin className="w-3 h-3 text-[#0b4a5c] flex-shrink-0" />
-                Rustenburg, North West, ZA
+                Mabeskraal, Rustenburg, South Africa
               </div>
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#00e5ff]/20 bg-[#00e5ff]/5 w-fit">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#7df9ff] animate-pulse" />
@@ -181,22 +180,11 @@ export default function Footer() {
                 </a>
               ))}
 
-              {/* ======================== Resume button ======================== */}
-              <a
-                href="/assets/resume/Ashley_K_Motsie_Resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group mt-2 flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-mono font-bold bg-[#00e5ff]/8 border border-[#00e5ff]/20 text-[#00e5ff] rounded-lg hover:bg-[#00e5ff]/15 hover:border-[#7df9ff]/40 hover:text-[#7df9ff] transition-all duration-200"
-              >
-                <Download className="w-3.5 h-3.5 group-hover:translate-y-px transition-transform duration-200" />
-                resume.pdf
-              </a>
-
               {/* ======================== Roles note ======================== */}
               <div className="mt-1 p-3 rounded-lg border border-[#00e5ff]/8 bg-[#00e5ff]/3">
                 <p className="text-[#0097a7] font-mono text-[9px] mb-1">$ echo $ROLES</p>
                 <p className="text-gray-700 font-mono text-[10px] leading-relaxed">
-                  1 active position
+                  Open to professional opportunities
                 </p>
               </div>
             </div>

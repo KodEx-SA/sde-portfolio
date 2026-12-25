@@ -9,16 +9,16 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "ashley@kodex-sa.dev",
+    value: "motsieashley31@gmail.com",
     href: "mailto:motsieashley31@gmail.com",
     hint: "Best for project inquiries",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "Rustenburg, North West, ZA",
+    value: "Mabeskraal, Rustenburg, North West, South Africa",
     href: null,
-    hint: "Open to remote worldwide",
+    hint: "Remote first · Hybrid second · On-site last",
   },
   {
     icon: FaGithub,

@@ -30,9 +30,9 @@ const certificates = [
     color: "from-teal-500/20 to-[#00e5ff]/10",
   },
   {
-    title: "IT & Computer Sciences",
+    title: "NCV Level 4, Information Technology",
     issuer: "Orbit TVET College",
-    year: "2023",
+    year: "2022–2024",
     image: "/assets/certificates/cert-it-completion.jpeg",
     description: "NCV National Certificate in Information Technology and Computer Sciences — Level 4.",
     color: "from-[#00ff9c]/20 to-teal-500/10",
@@ -56,7 +56,7 @@ export default function Achievements() {
             [ 07 // achievements.log ]
           </div>
           <h2 className="text-4xl md:text-5xl font-black text-white font-mono">
-            Certifications &amp; <span className="text-[#7df9ff]">Awards</span>
+            Education &amp; <span className="text-[#7df9ff]">Certifications</span>
           </h2>
           <div className="w-10 h-0.5 bg-[#00e5ff]/50" />
         </div>
@@ -75,6 +75,7 @@ export default function Achievements() {
                   src={cert.image}
                   alt={cert.title}
                   fill
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 {/* ======================== Gradient overlay ======================== */}
@@ -111,6 +112,9 @@ export default function Achievements() {
             </button>
           ))}
         </div>
+        <p className="mt-6 text-gray-600 font-mono text-xs leading-relaxed">
+          Cisco Networking Academy: four certifications. Selected for the GIZ TVET Graduate Programme for CompTIA A+ (Core 1 and 2); programme start date to be confirmed.
+        </p>
       </div>
 
       {/* ======================== Lightbox ======================== */}
@@ -137,6 +141,7 @@ export default function Achievements() {
                 src={selected.image}
                 alt={selected.title}
                 fill
+                sizes="(min-width: 768px) 768px, 100vw"
                 className="object-contain p-4"
               />
             </div>

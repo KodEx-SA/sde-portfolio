@@ -5,55 +5,72 @@ import { Briefcase, Calendar, MapPin, ChevronDown } from "lucide-react"
 
 const experiences = [
   {
-    title: "AI Software Developer",
-    company: "AI Global Networks",
-    type: "Full-time",
-    period: "July 2025 - May 2026",
+    title: "Graphic Designer and Content Creator",
+    company: "Bossini SA",
+    type: "On-site",
+    period: "September – October 2026",
+    location: "Rustenburg, South Africa",
+    current: false,
+    description:
+      "Supported the brand’s visual content and online marketing, combining creative production with e-commerce administration.",
+    highlights: [
+      "Created promotional banners and marketing material",
+      "Produced photography and edited images using Photoshop and the Adobe suite",
+      "Edited video content and managed social media posting",
+      "Uploaded and managed Shopify products, including product SEO",
+    ],
+    stack: ["Photoshop", "Adobe suite", "Photography", "Video editing", "Shopify", "SEO"],
+  },
+  {
+    title: "Frontend Developer and Graphic Designer",
+    company: "Maps Media Productions",
+    type: "Part-time · Remote",
+    period: "November 2025 – September 2026",
     location: "Remote, South Africa",
     current: false,
     description:
-      "Building and maintaining AI-powered web applications and chatbot systems for the company's client base. Responsible for designing the full-stack architecture, integrating LLM APIs, and deploying production-ready solutions.",
+      "Collaborated on website and design work, including the Taahirah Modelling Agency website.",
     highlights: [
-      "Built a production Groq-powered AI chatbot with streaming responses and context memory",
-      "Designed a secure Node.js/Express backend proxying LLM APIs to keep keys server-side",
-      "Developed the company website with a full redesign using black/orange/white brand identity",
-      "Integrated the 'Smith' AI assistant with company-specific knowledge and a macOS-style UI",
+      "Co-designed the Taahirah Modelling Agency website with the CEO and a co-worker",
+      "Built the complete frontend using HTML, CSS and JavaScript; a co-worker developed the backend",
+      "Handled most of the project documentation",
+      "Delivered the live website to the agency on time",
     ],
-    stack: ["React", "Node.js", "Express", "Groq API", "Next.js", "JavaScript"],
+    stack: ["HTML", "CSS", "JavaScript", "Graphic design", "Documentation"],
   },
   {
-    title: "Junior Software Developer & IT Technician",
-    company: "Eullafied Tech Solutions",
-    type: "Full-time",
-    period: "June 2025 - May 2026",
-    location: "Rustenburg, North West, ZA",
+    title: "Software Developer and AI Engineer",
+    company: "AI Global Networks",
+    type: "Remote",
+    period: "July 2025 – May 2026",
+    location: "Remote, South Africa",
     current: false,
     description:
-      "Developed internal business tools and client-facing web applications while also handling IT support and infrastructure. Key projects included a full Intern Management System and a Help Desk platform.",
+      "Worked on the company website, an AI chatbot demonstration and the frontend of a client-facing event platform.",
     highlights: [
-      "Built the Intern Management System (IMS) with dark split-panel login, sortable tables, CSV export, and SA ID validation",
-      "Developed the Eullafied Help Desk with NestJS + React/TypeScript fully integrated with Supabase",
-      "Implemented a 3-step intern registration flow with email notifications via Nodemailer",
-      "Created avatar upload, role-based access, and a Windows batch launcher for CEO deployment",
+      "Designed and built the company landing page using HTML, CSS, Bootstrap and JavaScript",
+      "Built a demo chatbot using Groq and Claude APIs to answer questions about services, opening hours and prices",
+      "Fixed streaming-response and API bugs and updated chatbot content",
+      "Designed and built the full frontend of the Sasbo AI Symposium 2026 platform",
+      "Collaborated with a distributed team through GitHub across time zones",
     ],
-    stack: ["NestJS", "React", "TypeScript", "Supabase", "PostgreSQL", "Nodemailer"],
+    stack: ["JavaScript", "HTML", "CSS", "Bootstrap", "Groq API", "Claude API", "GitHub"],
   },
   {
-    title: "Web Developer & Graphic Designer",
-    company: "Maps Media Productions",
-    type: "Freelance",
-    period: "August 2024 - Present",
-    location: "Rustenburg, North West, ZA",
-    current: true,
+    title: "Junior Software Developer and IT Technician (Intern)",
+    company: "Eullafied Tech Solutions",
+    type: "One-year on-site internship",
+    period: "June 2025 – May 2026",
+    location: "Rustenburg, North West, South Africa",
+    current: false,
     description:
-      "Freelancing under the Maps Media Productions brand — designing and building websites for South African small businesses, hospitality brands, real estate, and modelling agencies. Also responsible for brand identity and graphic design.",
+      "Combined practical IT support at schools around Rustenburg with development work on internal business tools.",
     highlights: [
-      "Delivered websites for Isong Cafe, Mogokare Lodge, Mpetha Construction, and Taahirah Modelling Agency",
-      "Used unsolicited demo sites as pitch tools to win new clients across industries",
-      "Designed brand identities including logos, colour systems, and print materials",
-      "Managed full project lifecycle from discovery to deployment and handover",
+      "Provided on-site software upgrade and hardware troubleshooting support at schools, working in pairs and teams",
+      "Worked on a help desk ticketing prototype built with NestJS and SQLite; it was handed to a mentor while still in progress",
+      "Fixed an existing Intern Management System originally built by a former intern",
     ],
-    stack: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS", "Figma", "Canva"],
+    stack: ["NestJS", "SQLite", "IT support", "Hardware troubleshooting"],
   },
 ]
 
@@ -81,14 +98,9 @@ export default function Experience() {
           <div className="w-10 h-0.5 bg-[#00e5ff]/50" />
         </div>
 
-        {/* ======================== Active roles badge ======================== */}
-        <div className="flex items-center gap-3 mb-10">
-          <p className="text-[#00b8d4] font-mono text-xs">$ echo $ACTIVE_ROLES</p>
-          <div className="flex items-center gap-2 px-3 py-1 rounded-full border border-[#00e5ff]/20 bg-[#00e5ff]/5">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#7df9ff] animate-pulse" />
-            <span className="text-[#00e5ff] font-mono text-xs">1 active position & 2 past positions</span>
-          </div>
-        </div>
+        <p className="text-gray-600 font-mono text-xs mb-10">
+          A summary of professional roles and internship experience.
+        </p>
 
         {/* ======================== Timeline ======================== */}
         <div className="relative">
