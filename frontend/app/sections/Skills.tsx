@@ -2,43 +2,54 @@
 
 const skillGroups = [
   {
+    category: "Languages",
+    command: "$ ls languages/",
+    skills: ["JavaScript", "TypeScript", "Python", "HTML", "CSS", "SQL"],
+  },
+  {
     category: "Frontend",
     command: "$ ls frontend/",
-    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "HTML5", "CSS3"],
+    skills: ["React", "Next.js", "Vite", "Tailwind CSS", "Bootstrap", "Framer Motion"],
   },
   {
     category: "Backend",
     command: "$ ls backend/",
-    skills: ["Node.js", "Express", "NestJS", "Python", "FastAPI", "Flask", "REST APIs"],
+    skills: ["Node.js", "Express", "NestJS", "Django", "Django REST Framework"],
   },
   {
-    category: "Databases",
-    command: "$ ls databases/",
-    skills: ["PostgreSQL", "Neon DB", "Supabase", "Prisma ORM", "MongoDB", "Redis"],
+    category: "Data",
+    command: "$ ls data/",
+    skills: ["PostgreSQL", "Supabase", "SQLite", "MySQL", "MSSQL"],
   },
   {
-    category: "AI & ML",
+    category: "AI and voice",
     command: "$ ls ai/",
-    skills: ["Groq API", "OpenAI API", "Anthropic Claude", "LangChain", "LiveKit", "PyTorch"],
+    skills: ["Groq API", "Claude API", "LiveKit Agents", "Speech-to-text", "Text-to-speech"],
   },
   {
-    category: "DevOps & Tools",
-    command: "$ ls devops/",
-    skills: ["Docker", "Git", "GitHub", "Netlify", "Vercel", "Render", "Linux Mint"],
+    category: "Computer vision",
+    command: "$ ls vision/",
+    skills: ["OpenCV", "MediaPipe"],
   },
   {
-    category: "Design",
-    command: "$ ls design/",
-    skills: ["Figma", "Canva", "UI/UX Design", "Responsive Design", "Graphic Design"],
+    category: "Mobile",
+    command: "$ ls mobile/",
+    skills: ["Dart", "Flutter"],
+  },
+  {
+    category: "Tools and hosting",
+    command: "$ ls tools/",
+    skills: ["Git", "GitHub", "Vercel", "Netlify", "Render", "Linux"],
+  },
+  {
+    category: "Design and content",
+    command: "$ ls creative/",
+    skills: ["Photoshop", "Adobe suite", "Video editing", "Shopify", "SEO"],
   },
 ]
 
-const stats = [
-  { value: "3+", label: "Years Experience" },
-  { value: "15+", label: "Projects Shipped" },
-  { value: "1", label: "Active Role" },
-  { value: "3+", label: "Technologies" },
-]
+const additionalExposure = ["PHP", "VB.NET", "C#"]
+
 
 export default function Skills() {
   return (
@@ -90,15 +101,9 @@ export default function Skills() {
           ))}
         </div>
 
-        {/* ======================== Stats ======================== */}
-        <div className="mt-16 grid grid-cols-2 sm:grid-cols-4 gap-6">
-          {stats.map((stat) => (
-            <div key={stat.label} className="text-center group">
-              <p className="text-4xl font-black font-mono text-[#7df9ff] group-hover:text-[#c9fbff] transition-colors duration-200">{stat.value}</p>
-              <p className="text-gray-600 font-mono text-xs mt-1.5">{stat.label}</p>
-            </div>
-          ))}
-        </div>
+        <p className="mt-8 text-gray-600 font-mono text-xs leading-relaxed">
+          Also familiar with {additionalExposure.join(", ")} through additional projects and self-directed learning; currently learning C.
+        </p>
       </div>
     </section>
   )

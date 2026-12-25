@@ -17,13 +17,13 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://chatdevhub.netlify.app'),
-  title: "Ashley Motsie | Software Developer",
-  description: "Full-Stack Developer & AI Engineer based in Rustenburg, South Africa. Building production-ready web apps and AI-powered tools.",
+  metadataBase: new URL('https://ashleydevhub.vercel.app'),
+  title: "Ashley Koketso Motsie | Software Developer & AI Engineer",
+  description: "Ashley Koketso Motsie is a software developer and AI engineer from Rustenburg, South Africa, working across web development, AI integration, computer vision and IT support.",
   openGraph: {
-    title: "Ashley Motsie | Software Developer",
-    description: "Full-Stack Developer & AI Engineer based in South Africa.",
-    url: "https://chatdevhub.netlify.app",
+    title: "Ashley Koketso Motsie | Software Developer & AI Engineer",
+    description: "Software Developer | AI Engineer | IT Technician based in South Africa.",
+    url: "https://ashleydevhub.vercel.app",
     siteName: "Ashley Motsie Portfolio",
     images: [{ url: "/og-preview.png.jpeg" }],
     type: "website",

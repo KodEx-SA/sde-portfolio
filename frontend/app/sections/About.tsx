@@ -3,16 +3,17 @@
 import Image from "next/image"
 import { MapPin, Briefcase, GraduationCap, Code2 } from "lucide-react"
 
-const roles = [
-  // { title: "AI Software Developer", company: "AI Global Networks", type: "Full-time" },
-  // { title: "Junior Software Developer & IT Technician", company: "Eullafied Tech Solutions", type: "12 months contract" },
-  { title: "Web Developer & Graphic Designer", company: "Maps Media Productions", type: "Freelance" },
+const focusAreas = [
+  { title: "Web development", detail: "Frontend and backend applications" },
+  { title: "AI integration", detail: "LLM APIs, voice assistants and automation" },
+  { title: "Computer vision", detail: "Python, OpenCV and MediaPipe" },
+  { title: "IT support", detail: "Hardware, software and networking support" },
 ]
 
 const facts = [
-  { icon: MapPin, label: "Location", value: "Rustenburg, North West, ZA" },
-  { icon: Briefcase, label: "Active Roles", value: "1 position, 2 past positions" },
-  { icon: GraduationCap, label: "Education", value: "NCV IT & Computer Sciences(NQF Level 4) - Orbit TVET College" },
+  { icon: MapPin, label: "Location", value: "Mabeskraal, Rustenburg, North West, South Africa" },
+  { icon: Briefcase, label: "Work preference", value: "Remote first · Hybrid second · On-site last" },
+  { icon: GraduationCap, label: "Education", value: "NCV Level 4, Information Technology · Orbit TVET College (2022–2024)" },
   { icon: Code2, label: "GitHub", value: "github.com/KodEx-SA" },
 ]
 
@@ -48,7 +49,7 @@ export default function About() {
                   src="/assets/images/my_pic.png"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
-                  alt="..."
+                  alt="Portrait of Ashley Koketso Motsie"
                 />
               </div>
               <div className="absolute -top-2 -left-2 w-4 h-4 border-t-2 border-l-2 border-[#00e5ff]/50" />
@@ -77,16 +78,13 @@ export default function About() {
             {/* ======================== Bio ======================== */}
             <div className="space-y-4">
               <p className="text-gray-400 text-sm leading-relaxed">
-                I&apos;m a Software Developer and AI Engineer based in Rustenburg, South Africa. Currently
-                juggling two active roles, building production-ready software for real clients and businesses.
+                I&apos;m a software developer and AI engineer based in Mabeskraal, Rustenburg, South Africa, with about one year of professional experience across web development, LLM API integration and IT support.
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                I work across the full-stack projects from crafting responsive frontends with React and Next.js to building
-                secure backend APIs, integrating AI/LLM pipelines, and deploying to cloud platforms. My work spans
-                web apps, AI chatbots, e-commerce platforms, and internal business tools.
+                My work spans React and Next.js interfaces, TypeScript and Node.js applications, Python projects, AI voice assistants, computer vision, e-commerce and business tools. I also bring design and content skills, including photography, graphic design and video editing.
               </p>
               <p className="text-gray-400 text-sm leading-relaxed">
-                Under my GitHub organization{" "}
+                Through my GitHub identity{" "}
                 <a
                   href="https://github.com/KodEx-SA"
                   target="_blank"
@@ -95,28 +93,18 @@ export default function About() {
                 >
                   KodEx-SA
                 </a>
-                , I freelance for South African businesses and build open-source projects. Actively seeking
-                international remote opportunities.
+                , I contribute to open-source work and develop projects under the KodEx-SA identity. I’m particularly interested in software development, AI integration, automation, Python/Django and PropTech.
               </p>
             </div>
 
-            {/* ======================== Active roles ======================== */}
+            {/* ======================== Current focus ======================== */}
             <div>
-              <p className="text-[#00b8d4] font-mono text-[10px] mb-4">$ cat active_roles.txt</p>
-              <div className="flex flex-col gap-2.5">
-                {roles.map((role, i) => (
-                  <div
-                    key={i}
-                    className="flex items-start gap-3 p-3.5 rounded-xl border border-[#00e5ff]/10 bg-[#00e5ff]/3 hover:border-[#00e5ff]/25 hover:bg-[#00e5ff]/6 transition-all duration-200 group"
-                  >
-                    <div className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#7df9ff] flex-shrink-0 animate-pulse" />
-                    <div>
-                      <p className="text-white font-mono text-xs font-bold leading-snug">{role.title}</p>
-                      <p className="text-gray-600 font-mono text-[10px] mt-0.5">
-                        {role.company}
-                        <span className="text-[#0b4a5c] ml-1.5">— {role.type}</span>
-                      </p>
-                    </div>
+              <p className="text-[#00b8d4] font-mono text-[10px] mb-4">$ ls focus_areas/</p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {focusAreas.map((item) => (
+                  <div key={item.title} className="p-3.5 rounded-xl border border-[#00e5ff]/10 bg-[#00e5ff]/3">
+                    <p className="text-white font-mono text-xs font-bold">{item.title}</p>
+                    <p className="text-gray-600 font-mono text-[10px] mt-1">{item.detail}</p>
                   </div>
                 ))}
               </div>

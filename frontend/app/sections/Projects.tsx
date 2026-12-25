@@ -6,80 +6,123 @@ import { FaGithub } from "react-icons/fa"
 
 const projects = [
   {
+    title: "Driver Drowsiness and Fatigue Monitoring System",
+    description: "A computer-vision system that monitors facial cues such as eye closure, yawning and looking away. It calculates a real-time fatigue score, raises high-risk alerts and provides event logs, trends and data export.",
+    image: "",
+    tags: ["Computer Vision", "Python"],
+    stack: ["Python", "OpenCV", "MediaPipe", "Streamlit", "NumPy", "Pandas"],
+    github: null,
+    live: null,
+    year: "Featured",
+    status: "Project",
+    featured: true,
+  },
+  {
+    title: "CodeMentor",
+    description: "A code-review learning platform designed to support learning through structured code feedback.",
+    image: "",
+    tags: ["Learning", "Web App"],
+    stack: ["Django", "Django REST Framework"],
+    github: null,
+    live: null,
+    year: "Featured",
+    status: "Project",
+    featured: true,
+  },
+  {
+    title: "Clare",
+    description: "An AI voice assistant with a web dashboard, ten registered tools, memory and a searchable knowledge base. Currently in progress.",
+    image: "",
+    tags: ["AI", "Voice Assistant"],
+    stack: ["LiveKit Agents", "Deepgram", "Groq", "Cartesia", "Supabase", "Next.js", "PostgreSQL"],
+    github: null,
+    live: null,
+    year: "In progress",
+    status: "In progress",
+    featured: true,
+  },
+  {
+    title: "Jarvis",
+    description: "An agentic personal assistant in progress, intended to support voice commands, browsing, email, calendar, coding help, app control and reminders.",
+    image: "",
+    tags: ["AI Agents", "Automation"],
+    stack: [],
+    github: null,
+    live: null,
+    year: "In progress",
+    status: "In progress",
+    featured: true,
+  },
+  {
+    title: "Spendly",
+    description: "An AI expense tracker built to help users organise and understand spending.",
+    image: "",
+    tags: ["AI", "Finance"],
+    stack: ["Next.js 15", "Supabase", "Anthropic API"],
+    github: null,
+    live: null,
+    year: "Project",
+    status: "Project",
+    featured: false,
+  },
+  {
+    title: "eDuBaskets",
+    description: "A student hamper e-commerce application with online payment integration.",
+    image: "",
+    tags: ["E-Commerce"],
+    stack: ["Next.js", "Supabase", "PayFast"],
+    github: null,
+    live: null,
+    year: "Project",
+    status: "Project",
+    featured: false,
+  },
+  {
+    title: "SafeCircle",
+    description: "A family safety mobile application built with Expo and React Native.",
+    image: "",
+    tags: ["Mobile"],
+    stack: ["Expo", "React Native"],
+    github: null,
+    live: null,
+    year: "Project",
+    status: "Project",
+    featured: false,
+  },
+  {
+    title: "Bilingual Catechism App",
+    description: "A Flutter Android app for a Pentecostal Holiness Church, supporting Setswana and English, quizzes and progress tracking.",
+    image: "",
+    tags: ["Mobile", "Education"],
+    stack: ["Flutter", "Android"],
+    github: null,
+    live: null,
+    year: "Project",
+    status: "Project",
+    featured: false,
+  },
+  {
+    title: "ETS WiFi Captive Portal",
+    description: "A Node.js, Express and SQLite captive portal with encryption, authentication and an admin dashboard. Submitted as a partial but functional build with handover documents.",
+    image: "",
+    tags: ["Networking", "Web App"],
+    stack: ["Node.js", "Express", "SQLite"],
+    github: null,
+    live: null,
+    year: "Submitted",
+    status: "Partial build",
+    featured: false,
+  },
+  {
     title: "Trading-R1 Trace Market",
-    description: "A reasoning-trace marketplace built on Arc. AI agents generate structured investment theses via the TradingAgents framework,  each trace is pinned to IPFS and hashed on-chain, and users stake USDC on which reasoning patterns converge to profit.",
+    description: "A hackathon project for the Agora Agents Hackathon, deployed to Arc Testnet and submitted.",
     image: "/assets/images/screen5.png",
-    tags: ["Arc Testnet", "Web3", "AI", "Finance"],
-    stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Wagmi + RainbowKit", "Groq", "Foundry"],
+    tags: ["Hackathon", "AI", "Web3"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Groq", "Foundry"],
     github: "https://github.com/KodEx-SA/trading-r1",
     live: "https://trading-r1-trace-market.vercel.app/",
     year: "2026",
-    featured: true,
-  },
-  {
-    title: "Generative AI Chatbot",
-    description: "Real-time conversational AI chatbot powered by Groq API with streaming responses, context memory, typing indicators, and a polished dark UI. Built for production at AI Global Networks.",
-    image: "/assets/images/AI-Assistant.png",
-    tags: ["Generative AI"],
-    stack: ["React", "Vite", "Groq API", "JavaScript"],
-    github: "https://github.com/KodEx-SA/ReactJs-ChatBot",
-    live: "https://generativechatbot.netlify.app/",
-    year: "2024",
-    featured: true,
-  },
-  {
-    title: "Sasbo AI Symposium 2026",
-    description: "Finance union AI Symposium platform — advanced scroll animations, particle networks, countdown timer, event schedule, speaker showcase, and registration. Built with Next.js 15 and TypeScript.",
-    image: "/assets/images/sasbo.jpeg",
-    tags: ["Event", "Finance"],
-    stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    github: "https://github.com/KodEx-SA/sasbo-ai-symposium",
-    live: "https://sasbo-ai-symposium.vercel.app/",
-    year: "2025",
-    featured: true,
-  },
-  {
-    title: "Modern Ubizo iMarket",
-    description: "Full-featured South African e-commerce landing platform connecting buyers and sellers. Responsive, fast, and built with a modern stack.",
-    image: "/assets/images/ubizo.png",
-    tags: ["E-Commerce"],
-    stack: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/KodEx-SA/ubizo-e-commerce-landing-page",
-    live: "https://ubizo-e-commerce-landing-page.onrender.com/",
-    year: "2024",
-    featured: false,
-  },
-  {
-    title: "Isong Cafe — Bar & Grill",
-    description: "A polished, mobile-first website for a local cafe and grill featuring a full menu showcase, brand story, location info, and smooth scroll UX.",
-    image: "/assets/images/Isong.png",
-    tags: ["Hospitality"],
-    stack: ["HTML5", "Tailwind CSS", "JavaScript"],
-    github: "https://github.com/KodEx-SA/Isong-Cafe-website",
-    live: "https://isong-cafe.vercel.app/",
-    year: "2023",
-    featured: false,
-  },
-  {
-    title: "Gauteng Rentals Directory",
-    description: "AI-powered rental property search for Gauteng — fast filtering, smart recommendations, and a clean UI designed for South African users.",
-    image: "/assets/images/gauteng-rentals.png",
-    tags: ["Real Estate"],
-    stack: ["HTML5", "CSS3", "JavaScript"],
-    github: "https://github.com/KodEx-SA/jhb-rental-directory",
-    live: "https://gauteng-rental-directory-landing-pa.vercel.app/",
-    year: "2024",
-    featured: false,
-  },
-  {
-    title: "TMA Modelling Agency",
-    description: "Professional brand website for Taahirah Modelling Agency in Mahikeng — showcasing talent, services, and bookings with a high-fashion aesthetic.",
-    image: "",
-    tags: ["Branding"],
-    stack: ["HTML5", "CSS3", "JavaScript"],
-    github: "https://github.com/KodEx-SA/TMA",
-    live: "https://tmaofficial.co.za/",
-    year: "2023",
+    status: "Submitted",
     featured: false,
   },
 ]
@@ -136,6 +179,7 @@ export default function Projects() {
                       src={project.image}
                       alt={project.title}
                       fill
+                      sizes="(min-width: 1152px) 576px, (min-width: 768px) 50vw, 100vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-600 ease-out"
                     />
                     {/* ======================== Side fade into content ======================== */}
@@ -202,15 +246,17 @@ export default function Projects() {
                       <ExternalLink className="w-3 h-3 opacity-60 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform duration-200" />
                     </a>
                   )}
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 text-xs font-mono text-[#7df9ff] border border-[#00e5ff]/25 hover:border-[#7df9ff]/50 hover:bg-[#00e5ff]/8 px-5 py-2.5 rounded-lg transition-all duration-200 hover:-translate-y-px"
-                  >
-                    <FaGithub className="w-3.5 h-3.5" />
-                    Source
-                  </a>
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-xs font-mono text-[#7df9ff] border border-[#00e5ff]/25 hover:border-[#7df9ff]/50 hover:bg-[#00e5ff]/8 px-5 py-2.5 rounded-lg transition-all duration-200 hover:-translate-y-px"
+                    >
+                      <FaGithub className="w-3.5 h-3.5" />
+                      Source
+                    </a>
+                  )}
                 </div>
               </div>
             </div>
@@ -232,6 +278,7 @@ export default function Projects() {
                       src={project.image}
                       alt={project.title}
                       fill
+                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#05090f] via-[#05090f]/20 to-transparent" />
@@ -255,9 +302,8 @@ export default function Projects() {
 
                 {/* ======================== Live indicator ======================== */}
                 <div className="absolute top-2 right-2 z-10">
-                  <span className="flex items-center gap-1 text-[8px] font-mono px-1.5 py-0.5 rounded bg-black/70 backdrop-blur-sm border border-[#00e5ff]/20 text-[#00e5ff]">
-                    <span className="w-1 h-1 rounded-full bg-[#7df9ff] animate-pulse" />
-                    live
+                  <span className="text-[8px] font-mono px-1.5 py-0.5 rounded bg-black/70 backdrop-blur-sm border border-[#00e5ff]/20 text-[#00e5ff]">
+                    {project.status}
                   </span>
                 </div>
               </div>
@@ -310,15 +356,17 @@ export default function Projects() {
                       Live
                     </a>
                   )}
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-1 text-[10px] font-mono text-gray-700 hover:text-gray-400 transition-colors"
-                  >
-                    <FaGithub className="w-3 h-3" />
-                    Source
-                  </a>
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1 text-[10px] font-mono text-gray-700 hover:text-gray-400 transition-colors"
+                    >
+                      <FaGithub className="w-3 h-3" />
+                      Source
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

@@ -4,7 +4,7 @@ import { Terminal, AnimatedSpan, TypingAnimation } from "@/components/ui/termina
 import { Button } from "@/components/ui/button"
 import { Meteors } from "@/components/ui/meteors"
 import { ArcReactor } from "@/components/ui/arc-reactor"
-import { ArrowDown, Download, FolderOpen, Mail, GitBranch, ExternalLink } from "lucide-react"
+import { ArrowDown, FolderOpen, Mail, ExternalLink } from "lucide-react"
 import { FaGithub } from "react-icons/fa"
 
 export default function Hero() {
@@ -35,14 +35,14 @@ export default function Hero() {
             {/* Badge */}
             <div className="inline-flex items-center gap-2 w-fit px-3 py-1.5 rounded-full border border-[#00e5ff]/30 bg-[#00e5ff]/8 text-[#7df9ff] text-xs font-mono">
               <span className="w-1.5 h-1.5 rounded-full bg-[#7df9ff] animate-pulse" />
-              sys.online // available for opportunities
+              KODEX-SA // SOFTWARE & AI
             </div>
 
             {/* Name */}
             <div className="space-y-1">
               <p className="text-[#7df9ff] font-mono text-sm">&gt; operator identified:</p>
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black text-white leading-none tracking-tight">
-                Ashley K{" "}
+                Ashley Koketso{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7df9ff] via-[#00ff9c] to-[#00e5ff]">
                   Motsie
                 </span>
@@ -53,14 +53,13 @@ export default function Hero() {
 
             {/* Title */}
             <div className="border-l-2 border-[#00e5ff]/50 pl-4">
-              <p className="text-gray-300 font-mono text-sm">Software Developer &amp; AI Engineer</p>
+              <p className="text-gray-300 font-mono text-sm">Software Developer | AI Engineer | IT Technician</p>
               <p className="text-gray-600 font-mono text-xs mt-0.5">Rustenburg, North West, South Africa</p>
             </div>
 
             {/* Bio */}
             <p className="text-gray-500 text-sm leading-relaxed max-w-md">
-              I build production-ready web apps and AI-powered tools.
-              Passionate about clean code, great UX, and shipping things that work.
+              I build thoughtful web applications and AI-powered tools, from responsive interfaces and backend services to voice assistants and computer-vision projects.
             </p>
 
             {/* CTAs */}
@@ -74,18 +73,6 @@ export default function Hero() {
                   <FolderOpen className="w-4 h-4 group-hover:rotate-6 transition-transform duration-200" />
                   View Projects
                   <ExternalLink className="w-3 h-3 opacity-60" />
-                </a>
-              </Button>
-
-              <Button
-                asChild
-                size="lg"
-                variant="outline"
-                className="group border-2 border-[#00e5ff]/50 bg-[#00e5ff]/5 text-[#7df9ff] hover:bg-[#00e5ff]/12 hover:border-[#7df9ff] hover:text-[#c9fbff] font-mono font-semibold gap-2 px-6 text-sm hover:-translate-y-px transition-all duration-300 rounded-lg"
-              >
-                <a href="/assets/resume/Ashley_K_Motsie_Resume.pdf" target="_blank" rel="noopener noreferrer">
-                  <Download className="w-4 h-4 group-hover:translate-y-0.5 transition-transform duration-200" />
-                  Resume
                 </a>
               </Button>
 
@@ -114,7 +101,7 @@ export default function Hero() {
                 KodEx-SA
               </a>
               <span className="text-gray-800 text-xs">·</span>
-              <span className="text-gray-700 font-mono text-xs">&gt; 1 active role, 2 past</span>
+              <span className="text-gray-700 font-mono text-xs">&gt; Remote-first · South Africa</span>
             </div>
           </div>
 
@@ -140,7 +127,7 @@ export default function Hero() {
 
                 <TypingAnimation className="text-[#7df9ff] text-sm font-semibold mt-1">$ cat role.txt</TypingAnimation>
                 <AnimatedSpan className="text-[#bfefff] text-sm pl-3 pb-1">
-                  &gt; Software Developer &amp; AI Engineer
+                  &gt; Software Developer | AI Engineer | IT Technician
                 </AnimatedSpan>
 
                 <TypingAnimation className="text-[#7df9ff] text-sm font-semibold mt-1">$ pwd</TypingAnimation>
